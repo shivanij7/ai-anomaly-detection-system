@@ -1,0 +1,6 @@
+transaction_id,account_id,amount,transaction_type,country,device,transaction_hour,is_fraud
+T001,A1001,120.50,POS,US,Mobile,10,0
+T002,A1002,9999.99,Online,NG,Desktop,3,1
+T003,A1003,15.00,POS,US,Mobile,14,0
+T004,A1001,4500.00,Online,RU,Desktop,2,1
+T005,A1004,78.20,POS,US,Mobile,18,0
